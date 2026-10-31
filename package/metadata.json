@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Authors": [{ "Name": "Juan" }],
+        "Category": "System Information",
+        "Description": "CPU, RAM, GPU and network at a glance",
+        "Icon": "utilities-system-monitor",
+        "Id": "com.juanix.sysglance",
+        "License": "GPL-2.0-or-later",
+        "Name": "SysGlance",
+        "Version": "0.1",
+        "Website": "https://github.com/juanakajuan/sysglance-plasmoid"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
