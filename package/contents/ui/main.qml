@@ -21,11 +21,12 @@ PlasmoidItem {
         showRam: Plasmoid.configuration.showRam
         showGpu: Plasmoid.configuration.showGpu
         showNet: Plasmoid.configuration.showNet
+        showStorage: Plasmoid.configuration.showStorage
     }
 
     toolTipMainText: i18n("System")
-    toolTipSubText: i18n("CPU %1 · RAM %2 · GPU %3\nMiddle-click to change style",
-                         stats.percent(stats.cpu), stats.percent(stats.ram), stats.percent(stats.gpu))
+    toolTipSubText: i18n("CPU %1 · RAM %2 · GPU %3 · Disk %4\nMiddle-click to change style",
+                         stats.percent(stats.cpu), stats.percent(stats.ram), stats.percent(stats.gpu), stats.percent(stats.storage))
 
     compactRepresentation: MouseArea {
         id: compact
@@ -125,6 +126,10 @@ PlasmoidItem {
                 secondaryHistory: stats.netUp.history
                 scaleMax: stats.netScale
                 capacity: stats.capacity
+            }
+            StorageRow {
+                Layout.fillWidth: true
+                source: stats
             }
         }
     }

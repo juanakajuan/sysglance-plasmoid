@@ -11,5 +11,6 @@
     <entry name="showRam" type="Bool"><default>true</default></entry>
     <entry name="showGpu" type="Bool"><default>true</default></entry>
     <entry name="showNet" type="Bool"><default>true</default></entry>
+    <entry name="showStorage" type="Bool"><default>true</default></entry>
   </group>
 </kcfg>

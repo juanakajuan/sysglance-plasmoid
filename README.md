@@ -1,15 +1,15 @@
 # SysGlance
 
-A KDE Plasma 6 panel widget that shows CPU, RAM, GPU and network use at a glance.
+A KDE Plasma 6 panel widget that shows CPU, RAM, GPU, network and storage use at a glance.
 
 ![Panel styles and popup](test/preview.png)
 
 ## Features
 
-- One panel cell each for CPU %, RAM %, GPU % and download speed.
+- One panel cell each for CPU %, RAM %, GPU %, download speed and storage used (%).
 - Three panel styles: a graph behind the value, a bar under the value, or text only. Middle-click the widget to change the style.
 - A value of 90% or more turns red.
-- Click the widget to open a popup with larger graphs and more data: CPU frequency and temperature, used and total RAM, GPU temperature, power and VRAM, upload and download speed, and disk read and write speed.
+- Click the widget to open a popup with larger graphs and more data: CPU frequency and temperature, used and total RAM, GPU temperature, power and VRAM, upload and download speed, disk read and write speed, and used, total and available storage across the filesystems reported by KDE.
 - The data comes from `ksystemstats`, the same service that System Monitor uses.
 
 ## Requirements
